@@ -25,3 +25,13 @@ Outstanding before Play distribution: genuine device screenshots, verified priva
 ## Current in-progress app follow-up
 
 The published v42 release describes a guided first-run Quick Setup, keeping existing settings and encrypted AI keys, plus a shorter Guest C Auto-detect dropdown label. Source tests cover layout, stored-data retention and the 12 supported UI locales. GitHub confirms the signed v42 APK asset and checksum; live Samsung visual and microphone testing remain to be confirmed. This public repository contains only product information and public site files; the Android source and signing material remain private.
+
+## Automatic release updates and branding — 13 December 2026
+
+The live release card and expandable release notes read the stable public GitHub release feed on page load. `release.json` is the checked public fallback when GitHub's API is unavailable. Future versions display their own published notes, rather than a fixed v42 summary. General feature/help/privacy text and demonstrations still need editorial review when behaviour changes; release notes do not manufacture screenshots.
+
+The private Termux publisher calls `android/tools/sync_public_website.py` after a signed release has been published and its downloaded bytes verified. It validates the public APK digest, refreshes this site's version fallback/release metadata and mirrors the allowlisted public website files into `linguafast-updates/docs/`. A synchronization failure is reported separately from an already-published APK and can be retried without rebuilding. No paid Actions runner is needed. Both public repositories need write access in the owner's existing Termux session.
+
+New app/developer icons are in `images/brand/`. These are refreshed website assets; the matching Android icon requires the future v43 signed app update. Website publication does not install an app update. Both 512×512 PNGs have opaque backgrounds and are below 1 MB. Original artwork was generated for this project; no trademark clearance or global uniqueness is claimed.
+
+Validation: `node tests/release-card.cjs`.
