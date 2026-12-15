@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v50",
-  "name": "LinguaFast 1.50.0 (build 50)",
-  "published_at": "2026-12-15T17:15:23Z",
-  "body": "LinguaFast 1.50.0 (build 50) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 158351cbd74c171106b61b44031c389fd70722a35740cb2c34d4f65c309d5768\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.50.0 (build 50) — Translation direction\n\n• Keep direction suggestions for English and Romanian greetings followed by names.\n• Retry unchanged translations in the opposite direction with one tap, keeping the original message.\n• Manual language choices stay in place until you choose to reverse them.\n",
+  "tag_name": "android-v51",
+  "name": "LinguaFast 1.51.0 (build 51)",
+  "published_at": "2026-12-15T17:38:09Z",
+  "body": "LinguaFast 1.51.0 (build 51) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.51.0 (build 51) — Translate microphone\n\n• A second tap requests final words instead of cancelling the recording.\n• A pause in live transcription requests a final result if Android has not already ended speech.\n• Review unconfirmed words if recognition stalls. Existing drafts are kept.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v50_Update.apk",
-      "size": 8015520,
-      "digest": "sha256:158351cbd74c171106b61b44031c389fd70722a35740cb2c34d4f65c309d5768"
+      "name": "LinguaFast_v51_Update.apk",
+      "size": 8016080,
+      "digest": "sha256:37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34"
     }
   ]
 }
