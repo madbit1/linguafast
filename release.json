@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v47",
-  "name": "LinguaFast 1.47.0 (build 47)",
-  "published_at": "2026-12-15T14:48:29Z",
-  "body": "LinguaFast 1.47.0 (build 47) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 69a0d37884a360a291883f35ac2cefd6e78cc082b969af2af34f5be12d0d1ce1\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.47.0 (build 47) — Swap before typing\n\n• Tap ⇄ with an empty message to reverse languages even when FROM is Auto-detect.\n• LinguaFast remembers the last language pair and uses your phone language or a previous choice when needed.\n• Manual selection, detection for typed messages and source playback remain available.\n",
+  "tag_name": "android-v48",
+  "name": "LinguaFast 1.48.0 (build 48)",
+  "published_at": "2026-12-15T16:04:59Z",
+  "body": "LinguaFast 1.48.0 (build 48) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 9dfe266d2bcdcc5136cf0825b2c0c2a053ce021271b18d0299c3bae9e63fd876\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.48.0 (build 48) — Spelling and punctuation\n\n• Polish stays available after switching modes or changing a draft during a check.\n• Polish asks the provider to correct misplaced spaces, greeting punctuation and question endings.\n• When the provider suggests no changes, LinguaFast says so and keeps your original text.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v47_Update.apk",
-      "size": 8014548,
-      "digest": "sha256:69a0d37884a360a291883f35ac2cefd6e78cc082b969af2af34f5be12d0d1ce1"
+      "name": "LinguaFast_v48_Update.apk",
+      "size": 8014728,
+      "digest": "sha256:9dfe266d2bcdcc5136cf0825b2c0c2a053ce021271b18d0299c3bae9e63fd876"
     }
   ]
 }
