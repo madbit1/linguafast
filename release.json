@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v46",
-  "name": "LinguaFast 1.46.0 (build 46)",
-  "published_at": "2026-12-15T13:28:56Z",
-  "body": "LinguaFast 1.46.0 (build 46) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 2740fdfdde4c8d7cc81430fe8ae996c6ed299a6d53d2c03a468e7ff2ee15fd3f\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.46.0 (build 46) — Source audio\n\n• Tap the speaker under your original text to hear it in the language shown by Auto-detect, even before translation finishes.\n• A manual FROM selection takes priority. Editing the text prevents playback from using a previous message’s detected language.\n",
+  "tag_name": "android-v47",
+  "name": "LinguaFast 1.47.0 (build 47)",
+  "published_at": "2026-12-15T14:48:29Z",
+  "body": "LinguaFast 1.47.0 (build 47) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 69a0d37884a360a291883f35ac2cefd6e78cc082b969af2af34f5be12d0d1ce1\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.47.0 (build 47) — Swap before typing\n\n• Tap ⇄ with an empty message to reverse languages even when FROM is Auto-detect.\n• LinguaFast remembers the last language pair and uses your phone language or a previous choice when needed.\n• Manual selection, detection for typed messages and source playback remain available.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v46_Update.apk",
-      "size": 8014164,
-      "digest": "sha256:2740fdfdde4c8d7cc81430fe8ae996c6ed299a6d53d2c03a468e7ff2ee15fd3f"
+      "name": "LinguaFast_v47_Update.apk",
+      "size": 8014548,
+      "digest": "sha256:69a0d37884a360a291883f35ac2cefd6e78cc082b969af2af34f5be12d0d1ce1"
     }
   ]
 }
