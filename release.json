@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v51",
-  "name": "LinguaFast 1.51.0 (build 51)",
-  "published_at": "2026-12-15T17:38:09Z",
-  "body": "LinguaFast 1.51.0 (build 51) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.51.0 (build 51) — Translate microphone\n\n• A second tap requests final words instead of cancelling the recording.\n• A pause in live transcription requests a final result if Android has not already ended speech.\n• Review unconfirmed words if recognition stalls. Existing drafts are kept.\n",
+  "tag_name": "android-v52",
+  "name": "LinguaFast 1.52.0 (build 52)",
+  "published_at": "2026-12-15T19:40:16Z",
+  "body": "LinguaFast 1.52.0 (build 52) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.52.0 (build 52) — Keyboard visibility\n\n• Keep the Translate text field visible when the keyboard opens or changes height.\n• Respect the Android keyboard, status bar and navigation bar on edge-to-edge screens.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v51_Update.apk",
-      "size": 8016080,
-      "digest": "sha256:37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34"
+      "name": "LinguaFast_v52_Update.apk",
+      "size": 8033112,
+      "digest": "sha256:5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe"
     }
   ]
 }
