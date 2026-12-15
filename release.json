@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v49",
-  "name": "LinguaFast 1.49.0 (build 49)",
-  "published_at": "2026-12-15T16:52:38Z",
-  "body": "LinguaFast 1.49.0 (build 49) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 02972db1a84aa77440bd178f688d64f341cf5ba0129539e5b9ffa0f670fe7729\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.49.0 (build 49) — Language detection\n\n• Return to Auto-detect without clearing the draft.\n• Reverse a suggested language pair while keeping the typed message.\n• Distinguish Auto-translate from source detection and recognise common Romanian greetings.\n",
+  "tag_name": "android-v50",
+  "name": "LinguaFast 1.50.0 (build 50)",
+  "published_at": "2026-12-15T17:15:23Z",
+  "body": "LinguaFast 1.50.0 (build 50) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 158351cbd74c171106b61b44031c389fd70722a35740cb2c34d4f65c309d5768\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.50.0 (build 50) — Translation direction\n\n• Keep direction suggestions for English and Romanian greetings followed by names.\n• Retry unchanged translations in the opposite direction with one tap, keeping the original message.\n• Manual language choices stay in place until you choose to reverse them.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v49_Update.apk",
-      "size": 8015192,
-      "digest": "sha256:02972db1a84aa77440bd178f688d64f341cf5ba0129539e5b9ffa0f670fe7729"
+      "name": "LinguaFast_v50_Update.apk",
+      "size": 8015520,
+      "digest": "sha256:158351cbd74c171106b61b44031c389fd70722a35740cb2c34d4f65c309d5768"
     }
   ]
 }
