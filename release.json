@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v45",
-  "name": "LinguaFast 1.45.0 (build 45)",
-  "published_at": "2026-12-15T13:14:54Z",
-  "body": "LinguaFast 1.45.0 (build 45) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 5d243e1228444b9269ee32c765ca6fcbed8631792dc38f8f02d5ef3ecce0e6ba\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.45.0 (build 45)\n\n• Tap ⇄ to swap languages once Auto-detect shows a source language. Use Restore to bring back the previous message after swapping.\n• If both languages match, choose a different destination. Your text stays in place.\n• Manual language choices take priority over delayed detection results.\n• In AI mode, choose Automatic, Natural, Friendly, Romantic, Formal or Literal in Translate and Conversation. Your selection is saved on this device. Wording can vary by provider.\n",
+  "tag_name": "android-v46",
+  "name": "LinguaFast 1.46.0 (build 46)",
+  "published_at": "2026-12-15T13:28:56Z",
+  "body": "LinguaFast 1.46.0 (build 46) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 2740fdfdde4c8d7cc81430fe8ae996c6ed299a6d53d2c03a468e7ff2ee15fd3f\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.46.0 (build 46) — Source audio\n\n• Tap the speaker under your original text to hear it in the language shown by Auto-detect, even before translation finishes.\n• A manual FROM selection takes priority. Editing the text prevents playback from using a previous message’s detected language.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v45_Update.apk",
-      "size": 8014096,
-      "digest": "sha256:5d243e1228444b9269ee32c765ca6fcbed8631792dc38f8f02d5ef3ecce0e6ba"
+      "name": "LinguaFast_v46_Update.apk",
+      "size": 8014164,
+      "digest": "sha256:2740fdfdde4c8d7cc81430fe8ae996c6ed299a6d53d2c03a468e7ff2ee15fd3f"
     }
   ]
 }
