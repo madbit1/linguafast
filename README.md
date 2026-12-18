@@ -5,9 +5,13 @@
 
 [Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/linguafast/apps/)
 
-**Build 51 (v1.51.0)** lets you finish Translate dictation with a pause or second tap. If Android cannot confirm the words, review them before inserting them. Builds 49 and 50 added direction suggestions that preserve your draft. Auto-translate runs as you type. Choose Auto-detect separately for the source language.
+**Build 52 (v1.52.0)** adjusts the Translate editor when the Android keyboard opens or changes height. The [user guide](https://madbit1.github.io/linguafast/support.html#keyboard) also covers voice input, draft recovery and language direction.
 
-[Build 51 release](https://github.com/madbit1/linguafast-updates/releases/tag/android-v51) · APK SHA-256 `37cbf929e253fd818abc85e6a4f3acc6e3081f19de6811a0c587593a9b374e34`. Check the matching release page for other builds.
+[Build 52 release](https://github.com/madbit1/linguafast-updates/releases/tag/android-v52) · APK SHA-256 `5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe`. For other builds, use the checksum on the matching release page.
+
+## Catalogue maintenance
+
+The Stylish Future Designs catalogue lives in `apps/`. Keep one entry per product. Group related repositories, builds and modules under that entry. Link LinguaFast to the existing product page at the site root. Preserve the privacy, support and release URLs used by installed apps. Only link verified public distributions. Keep the catalogue in the main Pages repository.
 
 ## Pages and maintenance
 
@@ -22,7 +26,7 @@ The public repository `madbit1/linguafast-updates` contains a **legacy duplicate
 
 ## Accuracy and safety
 
-Website phone and chat examples are **illustrations, not screenshots** or proof of translation correctness. The secure in-app updater was confirmed on the user's Samsung through v36; v42 GitHub publication and APK digest have been independently confirmed, but successful v42 phone installation has not been established here. The user still approves Android installation. Play Protect and Samsung Auto Blocker must not be bypassed. GitHub releases are not Google Play approval.
+Website phone and chat examples are **illustrations, not screenshots** or proof of translation correctness. The user approves Android installation. Play Protect and Samsung Auto Blocker must not be bypassed. GitHub releases are not Google Play approval.
 
 Outstanding before Play distribution: genuine device screenshots, verified private developer and privacy contact, legal review, platform policy and data-safety review, and an approved Play build/AAB. Pricing for optional AI depends on the user's selected provider; speech accuracy depends on installed Android speech services.
 
@@ -32,6 +36,6 @@ The live release card and expandable release notes read the stable public GitHub
 
 The private Termux publisher calls `android/tools/sync_public_website.py` after a signed release has been published and its downloaded bytes verified. It validates the public APK digest, refreshes this site's version fallback/release metadata and mirrors the allowlisted public website files into `linguafast-updates/docs/`. A synchronization failure is reported separately from an already-published APK and can be retried without rebuilding. No paid Actions runner is needed. Both public repositories need write access in the owner's existing Termux session.
 
-New app/developer icons are in `images/brand/`. These are refreshed website assets; the matching Android icon requires the future v43 signed app update. Website publication does not install an app update. Both 512×512 PNGs have opaque backgrounds and are below 1 MB. Original artwork was generated for this project; no trademark clearance or global uniqueness is claimed.
+New app/developer icons are in `images/brand/`. These are refreshed website assets; Android package artwork is maintained separately. Website publication does not install an app update. Both 512×512 PNGs have opaque backgrounds and are below 1 MB. Original artwork was generated for this project; no trademark clearance or global uniqueness is claimed.
 
 Validation: `node tests/release-card.cjs`.

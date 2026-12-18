@@ -6,7 +6,7 @@
   const description = document.getElementById("release-copy");
   const link = document.getElementById("release-link");
   if (!version || !status || !description || !link || !window.fetch) return;
-  let shownBuild = 42;
+  let shownBuild = Number((version.textContent.match(/^v1\.(\d+)\.0$/)||[])[1]) || 52;
   const endpoint = "https://api.github.com/repos/madbit1/linguafast-updates/releases/latest";
   function applyRelease(release, live) {
     const found = /^android-v([1-9][0-9]*)$/.exec(String(release && release.tag_name || ""));

@@ -22,3 +22,5 @@ header.site-head{background:rgba(255,255,255,.96);border-bottom:1px solid var(--
 .phone-footer{flex-wrap:wrap;gap:4px;line-height:1.4}
 .chat-panel{border:3px solid var(--teal);padding:17px;border-radius:17px}
 .chat-head{background:rgba(13,148,136,.16);padding:10px 11px;border-radius:9px;border-bottom:1px solid rgba(45,212,191,.45)}
+
+.catalogue{background:#061529;color:white}.catalogue .container,.catalogue a{display:flex;align-items:center;gap:10px}.catalogue .container{justify-content:space-between;padding:13px 0}.catalogue a{color:#fff;font-weight:750;text-decoration:none}.catalogue a+a{color:#52efd1;font-size:14px}@media(max-width:420px){.catalogue a{font-size:13px}.catalogue a+a{font-size:12px}.catalogue svg{width:23px}}
