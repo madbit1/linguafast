@@ -1,15 +1,15 @@
 {
-  "tag_name": "android-v52",
-  "name": "LinguaFast 1.52.0 (build 52)",
-  "published_at": "2026-12-15T19:40:16Z",
-  "body": "LinguaFast 1.52.0 (build 52) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: 5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.52.0 (build 52) — Keyboard visibility\n\n• Keep the Translate text field visible when the keyboard opens or changes height.\n• Respect the Android keyboard, status bar and navigation bar on edge-to-edge screens.\n",
+  "tag_name": "android-v53",
+  "name": "LinguaFast 1.53.0 (build 53)",
+  "published_at": "2026-12-20T21:25:18Z",
+  "body": "LinguaFast 1.53.0 (build 53) signed Android update.\nPackage: com.linguafast.translatox\nSHA-256: c0c1a9af518d6aba2798e92bdfbcbca0d3e9cc4ca25f40c76ca16b7d478164c7\nAndroid installation requires user approval.\n\nRelease notes:\nLinguaFast v1.53.0 (build 53) — Android update\n\n• The translation screen can show one small Google banner or a sponsored travel offer at a time.\n• Travel offers open in your browser. Stylish Future Designs may earn a commission on bookings.\n• Review available Google ad choices under Settings → Ad privacy.\n",
   "draft": false,
   "prerelease": false,
   "assets": [
     {
-      "name": "LinguaFast_v52_Update.apk",
-      "size": 8033112,
-      "digest": "sha256:5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe"
+      "name": "LinguaFast_v53_Update.apk",
+      "size": 11763586,
+      "digest": "sha256:c0c1a9af518d6aba2798e92bdfbcbca0d3e9cc4ca25f40c76ca16b7d478164c7"
     }
   ]
 }
