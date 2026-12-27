@@ -3,7 +3,7 @@
 **Canonical public site:** https://madbit1.github.io/linguafast/  
 **Source:** this public repository, `madbit1/linguafast`, branch `main`. The Android application source and signing keys are maintained separately and privately.
 
-[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/linguafast/apps/)
+[Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/)
 
 **Build 52 (v1.52.0)** adjusts the Translate editor when the Android keyboard opens or changes height. The [user guide](https://madbit1.github.io/linguafast/support.html#keyboard) also covers voice input, draft recovery and language direction.
 
@@ -11,7 +11,7 @@
 
 ## Catalogue maintenance
 
-The Stylish Future Designs catalogue lives in `apps/`. Keep one entry per product. Group related repositories, builds and modules under that entry. Link LinguaFast to the existing product page at the site root. Preserve the privacy, support and release URLs used by installed apps. Only link verified public distributions. Keep the catalogue in the main Pages repository.
+The Stylish Future Designs catalogue lives in `madbit1/madbit1.github.io`. The old `apps/` pages are redirects. Keep one entry per product. Group related repositories, builds and modules under that entry. Link LinguaFast to the existing product page at the site root. Preserve the privacy, support and release URLs used by installed apps. Only link verified public distributions. Keep the catalogue in the main Pages repository.
 
 ## Pages and maintenance
 
