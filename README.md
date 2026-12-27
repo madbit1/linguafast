@@ -5,6 +5,10 @@
 
 [Latest stable Android release](https://github.com/madbit1/linguafast-updates/releases/latest) · [Setup and support](https://madbit1.github.io/linguafast/support.html) · [Stylish Future Designs](https://madbit1.github.io/)
 
+**[Build 53 (v1.53.0)](https://github.com/madbit1/linguafast-updates/releases/tag/android-v53) · 20 December 2026**
+
+The translation screen can show one small Google banner or one sponsored travel offer at a time. Open **Settings → Ad privacy** to review available Google ad choices. Travel offers open in your browser. Stylish Future Designs may earn a commission on bookings.
+
 **Build 52 (v1.52.0)** adjusts the Translate editor when the Android keyboard opens or changes height. The [user guide](https://madbit1.github.io/linguafast/support.html#keyboard) also covers voice input, draft recovery and language direction.
 
 [Build 52 release](https://github.com/madbit1/linguafast-updates/releases/tag/android-v52) · APK SHA-256 `5a721592e771160194567502e1eca71a59800b35403ada76db795c2453e11dfe`. For other builds, use the checksum on the matching release page.
