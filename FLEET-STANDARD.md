@@ -5,9 +5,7 @@ project's DEVAULT.md contract; agents (devin, copilot, builders) apply it.
 Purpose: every program follows the same floor, and programs can interop
 later because the contract is machine-readable.
 
-Distilled from fleet notes: devault's vault architecture, NeuralIDE's
-measured-cascade ruling, AI TRAVEL's secrets/deploy discipline, trading
-bot's audit-doc culture, Disk manager's crash.log lesson.
+Distilled from fleet experience: measured fallbacks, secrets and deployment discipline, audit logs and crash forensics.
 
 ## 1. Required files (every repo)
 
@@ -17,7 +15,7 @@ bot's audit-doc culture, Disk manager's crash.log lesson.
 | `CHANGELOG.md` | dated entries, newest first |
 | `LICENSE` | MIT — the fleet default (sole author can always re-license; it never blocks your own products) |
 | `.gitignore` | must cover: secrets (`*.env`, `*.jks`, `key.properties`, `*.pem`), build output, `__pycache__`, `node_modules` |
-| `DECISIONS.md` | permanent rulings log — "measured on hardware X, ruling: Y". Never delete entries, supersede by appending (NeuralIDE pattern) |
+| `DECISIONS.md` | permanent rulings log — "measured on hardware X, ruling: Y". Never delete entries, supersede by appending |
 | `DEVAULT.md` | the agent contract — requirements, stage checklist, rules, status feed |
 | `devault.ops.json` | machine-readable manifest — package id, stages, deploy, agent hints |
 | `PRIVACY.md` | **apps + websites only** — what data it touches, where it goes; a dated stub beats absent |
@@ -37,7 +35,7 @@ bot's audit-doc culture, Disk manager's crash.log lesson.
 - **Install-over is the normal upgrade path** — the installer overwrites
   binaries/registrations in place. Do NOT uninstall-then-install for
   routine updates: a real uninstaller may take user data with it, and on
-  Android it only exists for signature changes (NeuralIDE v1 lesson).
+  Android it only exists for signature changes.
 - The installer must be **idempotent** — re-running over an existing
   install repairs rather than duplicates (no double PATH entries, no
   duplicate shortcuts/Run keys).
@@ -186,7 +184,7 @@ devault add <Project>/<DEVICE>-<artifact> --file <path> --kind file \
   the off-machine backup — nothing else is needed for the artifact to
   survive a dead device.
 - An auto-import folder (`devault watch`) also picks up files named
-  `*-backup-*`, `*.nydxvault`, `*.age.enc`, `identity-seed.txt` — writing
+  `*-backup-*`, `*.age.enc`, `identity-seed.txt` — writing
   a backup into a watched folder vaults it with no call at all.
 - Restore is first-class: `devault get <name> --out <path>` writes the
   exact bytes back. Recovery flows should offer "pull from devault".
@@ -200,7 +198,7 @@ devault add <Project>/<DEVICE>-<artifact> --file <path> --kind file \
   unguarded; `go build ./...` must pass clean.
 - **Python**: `requirements.txt` pinned; single entry point
   (`app.py`/`main.py`); probe-test dependencies on target hardware —
-  import success proves nothing (NeuralIDE wheel ruling).
+  import success proves nothing.
 - **JS/static**: no build step unless needed; service-worker/PWA assets
   versioned; external calls degradable offline.
 - **PHP/webspace**: git → packaged archive → upload; databases, logs,
